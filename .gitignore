@@ -1,0 +1,51 @@
+# Python environments, caches and build files
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+*.pem
+*.key
+
+# Raw patient-level cBioPortal study data
+/brca_metabric/*
+!/brca_metabric/README.md
+/cBioPortal_data/
+/data/
+/datasets/
+*.tar.gz
+
+# Generated patient-level data, model binaries and predictions
+/outputs/*
+!/outputs/README.md
+*.joblib
+*.pkl
+*.pickle
+*.csv
+*.csv.gz
+*.parquet
+
+# Local ChromaDB may contain source guideline text
+/BCPFiles/chroma_db/
+
+# Local logs and recordings
+*.log
+*.mov
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
